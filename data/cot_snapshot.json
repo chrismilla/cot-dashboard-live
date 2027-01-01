@@ -1,5 +1,5 @@
 {
-  "generated_at_utc": "2026-12-31T19:42:06Z",
+  "generated_at_utc": "2027-01-01T01:18:21Z",
   "source_url": "https://publicreporting.cftc.gov/resource/udgc-27he.json",
   "history_weeks": 104,
   "market_order": [
@@ -673,27 +673,27 @@
       "intraday": {
         "symbol": "DIA",
         "label": "Dow Jones",
-        "as_of_utc": "2026-12-31T19:41:53Z",
-        "last_price": 493.26,
-        "day_change_pct": -1.11,
-        "pulse_score": 0,
-        "pulse_label": "BEARISH",
+        "as_of_utc": "2026-12-31T21:00:00Z",
+        "last_price": 494.26,
+        "day_change_pct": -0.91,
+        "pulse_score": 54,
+        "pulse_label": "NEUTRAL",
         "metrics": {
-          "vwap": 494.3203,
-          "price_vs_vwap_pct": -0.21,
+          "vwap": 494.2381,
+          "price_vs_vwap_pct": 0.0,
           "opening_range_high": 497.64,
           "opening_range_low": 495.285,
           "opening_range_state": "Below OR Low",
-          "ema20": 493.076,
-          "ema50": 493.4401,
-          "ema_stack": "Mixed Stack",
+          "ema20": 493.862,
+          "ema50": 493.7182,
+          "ema_stack": "Bull Stack",
           "pivot": 500.2967,
-          "price_vs_pivot_pct": -1.41,
+          "price_vs_pivot_pct": -1.21,
           "prior_day_high": 504.18,
           "prior_day_low": 497.86,
-          "price_vs_prior_high_pct": -2.17,
-          "price_vs_prior_low_pct": -0.92,
-          "session_structure": "AM Range Breakout Down"
+          "price_vs_prior_high_pct": -1.97,
+          "price_vs_prior_low_pct": -0.72,
+          "session_structure": "Rotation Around VWAP"
         },
         "spark": {
           "today": [
@@ -995,26 +995,101 @@
             {
               "t": "2026-12-31T19:25:00Z",
               "p": 493.39,
-              "v": 13079
+              "v": 16339
             },
             {
               "t": "2026-12-31T19:30:00Z",
               "p": 493.23,
-              "v": 22051
+              "v": 22674
             },
             {
               "t": "2026-12-31T19:35:00Z",
               "p": 493.1599,
-              "v": 6778
+              "v": 6752
             },
             {
               "t": "2026-12-31T19:40:00Z",
-              "p": 493.085,
-              "v": 1696
+              "p": 493.25,
+              "v": 5713
             },
             {
-              "t": "2026-12-31T19:41:53Z",
-              "p": 493.26,
+              "t": "2026-12-31T19:45:00Z",
+              "p": 493.29,
+              "v": 6305
+            },
+            {
+              "t": "2026-12-31T19:50:00Z",
+              "p": 493.6401,
+              "v": 4215
+            },
+            {
+              "t": "2026-12-31T19:55:00Z",
+              "p": 493.5699,
+              "v": 11495
+            },
+            {
+              "t": "2026-12-31T20:00:00Z",
+              "p": 493.76,
+              "v": 11136
+            },
+            {
+              "t": "2026-12-31T20:05:00Z",
+              "p": 493.825,
+              "v": 17260
+            },
+            {
+              "t": "2026-12-31T20:10:00Z",
+              "p": 493.84,
+              "v": 7486
+            },
+            {
+              "t": "2026-12-31T20:15:00Z",
+              "p": 494.17,
+              "v": 9641
+            },
+            {
+              "t": "2026-12-31T20:20:00Z",
+              "p": 494.15,
+              "v": 20356
+            },
+            {
+              "t": "2026-12-31T20:25:00Z",
+              "p": 494.37,
+              "v": 17684
+            },
+            {
+              "t": "2026-12-31T20:30:00Z",
+              "p": 494.2,
+              "v": 20895
+            },
+            {
+              "t": "2026-12-31T20:35:00Z",
+              "p": 494.34,
+              "v": 30990
+            },
+            {
+              "t": "2026-12-31T20:40:00Z",
+              "p": 494.1,
+              "v": 126202
+            },
+            {
+              "t": "2026-12-31T20:45:00Z",
+              "p": 493.68,
+              "v": 67328
+            },
+            {
+              "t": "2026-12-31T20:50:00Z",
+              "p": 494.13,
+              "v": 77435
+            },
+            {
+              "t": "2026-12-31T20:55:00Z",
+              "p": 494.26,
+              "v": 362151
+            },
+            {
+              "t": "2026-12-31T21:00:00Z",
+              "p": 494.26,
               "v": 0
             }
           ],
@@ -1413,17 +1488,17 @@
         }
       },
       "confluence": {
-        "score": 29,
-        "label": "BEARISH",
+        "score": 53,
+        "label": "NEUTRAL",
         "cot_score": 53,
-        "technical_score": 0,
+        "technical_score": 54,
         "cot_weight": 55,
         "technical_weight": 45,
-        "headline": "Bias bearish: favor failed bounces below 494.32.",
+        "headline": "Bias neutral: balance around 494.24, wait for range break.",
         "bullets": [
-          "Short bias below VWAP 494.32.",
-          "Acceleration setup under OR low 495.29.",
-          "If price reclaims and holds above VWAP, stand down."
+          "Respect OR boundaries 495.29-497.64.",
+          "Take quicker profits in choppy structure.",
+          "Switch directional only after clean acceptance outside range."
         ]
       }
     },
@@ -2086,27 +2161,27 @@
       "intraday": {
         "symbol": "QQQ",
         "label": "Nasdaq-100",
-        "as_of_utc": "2026-12-31T19:42:05Z",
-        "last_price": 659.99,
-        "day_change_pct": -1.44,
-        "pulse_score": 36,
-        "pulse_label": "BEARISH",
+        "as_of_utc": "2026-12-31T21:00:00Z",
+        "last_price": 662.52,
+        "day_change_pct": -1.06,
+        "pulse_score": 54,
+        "pulse_label": "NEUTRAL",
         "metrics": {
-          "vwap": 659.6799,
-          "price_vs_vwap_pct": 0.05,
+          "vwap": 659.8179,
+          "price_vs_vwap_pct": 0.41,
           "opening_range_high": 669.5299,
           "opening_range_low": 664.1,
           "opening_range_state": "Below OR Low",
-          "ema20": 659.6045,
-          "ema50": 660.2808,
-          "ema_stack": "Mixed Stack",
+          "ema20": 661.593,
+          "ema50": 661.104,
+          "ema_stack": "Bull Stack",
           "pivot": 670.9633,
-          "price_vs_pivot_pct": -1.64,
+          "price_vs_pivot_pct": -1.26,
           "prior_day_high": 677.92,
           "prior_day_low": 665.42,
-          "price_vs_prior_high_pct": -2.64,
-          "price_vs_prior_low_pct": -0.82,
-          "session_structure": "Rotation Around VWAP"
+          "price_vs_prior_high_pct": -2.27,
+          "price_vs_prior_low_pct": -0.44,
+          "session_structure": "Trend Continuation"
         },
         "spark": {
           "today": [
@@ -2422,12 +2497,87 @@
             },
             {
               "t": "2026-12-31T19:40:00Z",
-              "p": 659.975,
-              "v": 127530
+              "p": 659.94,
+              "v": 190721
             },
             {
-              "t": "2026-12-31T19:42:05Z",
-              "p": 659.99,
+              "t": "2026-12-31T19:45:00Z",
+              "p": 660.0799,
+              "v": 231663
+            },
+            {
+              "t": "2026-12-31T19:50:00Z",
+              "p": 661.0503,
+              "v": 234140
+            },
+            {
+              "t": "2026-12-31T19:55:00Z",
+              "p": 661.1158,
+              "v": 330154
+            },
+            {
+              "t": "2026-12-31T20:00:00Z",
+              "p": 661.4283,
+              "v": 195646
+            },
+            {
+              "t": "2026-12-31T20:05:00Z",
+              "p": 661.685,
+              "v": 161021
+            },
+            {
+              "t": "2026-12-31T20:10:00Z",
+              "p": 662.06,
+              "v": 306693
+            },
+            {
+              "t": "2026-12-31T20:15:00Z",
+              "p": 662.595,
+              "v": 483416
+            },
+            {
+              "t": "2026-12-31T20:20:00Z",
+              "p": 662.47,
+              "v": 237604
+            },
+            {
+              "t": "2026-12-31T20:25:00Z",
+              "p": 662.9309,
+              "v": 202182
+            },
+            {
+              "t": "2026-12-31T20:30:00Z",
+              "p": 662.5,
+              "v": 297726
+            },
+            {
+              "t": "2026-12-31T20:35:00Z",
+              "p": 662.47,
+              "v": 274800
+            },
+            {
+              "t": "2026-12-31T20:40:00Z",
+              "p": 662.0,
+              "v": 288799
+            },
+            {
+              "t": "2026-12-31T20:45:00Z",
+              "p": 661.4335,
+              "v": 377599
+            },
+            {
+              "t": "2026-12-31T20:50:00Z",
+              "p": 662.06,
+              "v": 821361
+            },
+            {
+              "t": "2026-12-31T20:55:00Z",
+              "p": 662.47,
+              "v": 2056025
+            },
+            {
+              "t": "2026-12-31T21:00:00Z",
+              "p": 662.52,
               "v": 0
             }
           ],
@@ -2826,13 +2976,13 @@
         }
       },
       "confluence": {
-        "score": 50,
+        "score": 58,
         "label": "NEUTRAL",
         "cot_score": 62,
-        "technical_score": 36,
+        "technical_score": 54,
         "cot_weight": 55,
         "technical_weight": 45,
-        "headline": "Bias neutral: balance around 659.68, wait for range break.",
+        "headline": "Bias neutral: balance around 659.82, wait for range break.",
         "bullets": [
           "Respect OR boundaries 664.10-669.53.",
           "Take quicker profits in choppy structure.",
@@ -3499,27 +3649,27 @@
       "intraday": {
         "symbol": "SPY",
         "label": "S&P 500",
-        "as_of_utc": "2026-12-31T19:42:06Z",
-        "last_price": 721.05,
-        "day_change_pct": -1.17,
-        "pulse_score": 0,
-        "pulse_label": "BEARISH",
+        "as_of_utc": "2026-12-31T21:00:00Z",
+        "last_price": 723.41,
+        "day_change_pct": -0.85,
+        "pulse_score": 54,
+        "pulse_label": "NEUTRAL",
         "metrics": {
-          "vwap": 721.1892,
-          "price_vs_vwap_pct": -0.02,
+          "vwap": 721.3976,
+          "price_vs_vwap_pct": 0.28,
           "opening_range_high": 729.15,
           "opening_range_low": 724.81,
           "opening_range_state": "Below OR Low",
-          "ema20": 720.9054,
-          "ema50": 721.5744,
-          "ema_stack": "Mixed Stack",
+          "ema20": 722.4294,
+          "ema50": 722.1274,
+          "ema_stack": "Bull Stack",
           "pivot": 731.1724,
-          "price_vs_pivot_pct": -1.38,
+          "price_vs_pivot_pct": -1.06,
           "prior_day_high": 736.9763,
           "prior_day_low": 726.931,
-          "price_vs_prior_high_pct": -2.16,
-          "price_vs_prior_low_pct": -0.81,
-          "session_structure": "AM Range Breakout Down"
+          "price_vs_prior_high_pct": -1.84,
+          "price_vs_prior_low_pct": -0.48,
+          "session_structure": "Trend Continuation"
         },
         "spark": {
           "today": [
@@ -3821,26 +3971,101 @@
             {
               "t": "2026-12-31T19:25:00Z",
               "p": 721.29,
-              "v": 453526
+              "v": 492400
             },
             {
               "t": "2026-12-31T19:30:00Z",
-              "p": 721.02,
-              "v": 275801
+              "p": 721.04,
+              "v": 275552
             },
             {
               "t": "2026-12-31T19:35:00Z",
               "p": 720.85,
-              "v": 188909
+              "v": 188787
             },
             {
               "t": "2026-12-31T19:40:00Z",
-              "p": 721.13,
-              "v": 137912
+              "p": 721.08,
+              "v": 270290
             },
             {
-              "t": "2026-12-31T19:42:06Z",
-              "p": 721.05,
+              "t": "2026-12-31T19:45:00Z",
+              "p": 721.145,
+              "v": 276799
+            },
+            {
+              "t": "2026-12-31T19:50:00Z",
+              "p": 721.91,
+              "v": 291683
+            },
+            {
+              "t": "2026-12-31T19:55:00Z",
+              "p": 721.89,
+              "v": 335049
+            },
+            {
+              "t": "2026-12-31T20:00:00Z",
+              "p": 722.23,
+              "v": 307196
+            },
+            {
+              "t": "2026-12-31T20:05:00Z",
+              "p": 722.39,
+              "v": 412961
+            },
+            {
+              "t": "2026-12-31T20:10:00Z",
+              "p": 722.53,
+              "v": 298698
+            },
+            {
+              "t": "2026-12-31T20:15:00Z",
+              "p": 723.09,
+              "v": 699400
+            },
+            {
+              "t": "2026-12-31T20:20:00Z",
+              "p": 723.04,
+              "v": 508004
+            },
+            {
+              "t": "2026-12-31T20:25:00Z",
+              "p": 723.4589,
+              "v": 338896
+            },
+            {
+              "t": "2026-12-31T20:30:00Z",
+              "p": 723.19,
+              "v": 619217
+            },
+            {
+              "t": "2026-12-31T20:35:00Z",
+              "p": 723.19,
+              "v": 810026
+            },
+            {
+              "t": "2026-12-31T20:40:00Z",
+              "p": 722.71,
+              "v": 883580
+            },
+            {
+              "t": "2026-12-31T20:45:00Z",
+              "p": 722.12,
+              "v": 1069166
+            },
+            {
+              "t": "2026-12-31T20:50:00Z",
+              "p": 722.91,
+              "v": 1566352
+            },
+            {
+              "t": "2026-12-31T20:55:00Z",
+              "p": 723.09,
+              "v": 6566156
+            },
+            {
+              "t": "2026-12-31T21:00:00Z",
+              "p": 723.41,
               "v": 0
             }
           ],
@@ -4239,17 +4464,17 @@
         }
       },
       "confluence": {
-        "score": 28,
-        "label": "BEARISH",
+        "score": 52,
+        "label": "NEUTRAL",
         "cot_score": 50,
-        "technical_score": 0,
+        "technical_score": 54,
         "cot_weight": 55,
         "technical_weight": 45,
-        "headline": "Bias bearish: favor failed bounces below 721.19.",
+        "headline": "Bias neutral: balance around 721.40, wait for range break.",
         "bullets": [
-          "Short bias below VWAP 721.19.",
-          "Acceleration setup under OR low 724.81.",
-          "If price reclaims and holds above VWAP, stand down."
+          "Respect OR boundaries 724.81-729.15.",
+          "Take quicker profits in choppy structure.",
+          "Switch directional only after clean acceptance outside range."
         ]
       }
     },
@@ -4912,26 +5137,26 @@
       "intraday": {
         "symbol": "DX-Y.NYB",
         "label": "U.S. Dollar Index",
-        "as_of_utc": "2026-12-31T19:32:04Z",
-        "last_price": 107.438,
-        "day_change_pct": 0.41,
+        "as_of_utc": "2026-12-31T21:00:00Z",
+        "last_price": 107.492,
+        "day_change_pct": 0.05,
         "pulse_score": 100,
         "pulse_label": "BULLISH",
         "metrics": {
-          "vwap": 107.3269,
-          "price_vs_vwap_pct": 0.1,
+          "vwap": 107.3567,
+          "price_vs_vwap_pct": 0.13,
           "opening_range_high": 107.227,
           "opening_range_low": 107.149,
           "opening_range_state": "Above OR High",
-          "ema20": 107.4236,
-          "ema50": 107.3682,
+          "ema20": 107.4622,
+          "ema50": 107.4172,
           "ema_stack": "Bull Stack",
           "pivot": 106.9143,
-          "price_vs_pivot_pct": 0.49,
+          "price_vs_pivot_pct": 0.54,
           "prior_day_high": 107.005,
           "prior_day_low": 106.756,
-          "price_vs_prior_high_pct": 0.4,
-          "price_vs_prior_low_pct": 0.64,
+          "price_vs_prior_high_pct": 0.46,
+          "price_vs_prior_low_pct": 0.69,
           "session_structure": "AM Range Breakout Up"
         },
         "spark": {
@@ -5238,12 +5463,97 @@
             },
             {
               "t": "2026-12-31T19:30:00Z",
-              "p": 107.438,
+              "p": 107.434,
               "v": 0
             },
             {
-              "t": "2026-12-31T19:32:04Z",
-              "p": 107.438,
+              "t": "2026-12-31T19:35:00Z",
+              "p": 107.443,
+              "v": 0
+            },
+            {
+              "t": "2026-12-31T19:40:00Z",
+              "p": 107.459,
+              "v": 0
+            },
+            {
+              "t": "2026-12-31T19:45:00Z",
+              "p": 107.448,
+              "v": 0
+            },
+            {
+              "t": "2026-12-31T19:50:00Z",
+              "p": 107.442,
+              "v": 0
+            },
+            {
+              "t": "2026-12-31T19:55:00Z",
+              "p": 107.44,
+              "v": 0
+            },
+            {
+              "t": "2026-12-31T20:00:00Z",
+              "p": 107.453,
+              "v": 0
+            },
+            {
+              "t": "2026-12-31T20:05:00Z",
+              "p": 107.467,
+              "v": 0
+            },
+            {
+              "t": "2026-12-31T20:10:00Z",
+              "p": 107.47,
+              "v": 0
+            },
+            {
+              "t": "2026-12-31T20:15:00Z",
+              "p": 107.471,
+              "v": 0
+            },
+            {
+              "t": "2026-12-31T20:20:00Z",
+              "p": 107.464,
+              "v": 0
+            },
+            {
+              "t": "2026-12-31T20:25:00Z",
+              "p": 107.47,
+              "v": 0
+            },
+            {
+              "t": "2026-12-31T20:30:00Z",
+              "p": 107.465,
+              "v": 0
+            },
+            {
+              "t": "2026-12-31T20:35:00Z",
+              "p": 107.473,
+              "v": 0
+            },
+            {
+              "t": "2026-12-31T20:40:00Z",
+              "p": 107.466,
+              "v": 0
+            },
+            {
+              "t": "2026-12-31T20:45:00Z",
+              "p": 107.464,
+              "v": 0
+            },
+            {
+              "t": "2026-12-31T20:50:00Z",
+              "p": 107.466,
+              "v": 0
+            },
+            {
+              "t": "2026-12-31T20:55:00Z",
+              "p": 107.5,
+              "v": 0
+            },
+            {
+              "t": "2026-12-31T21:00:00Z",
+              "p": 107.492,
               "v": 0
             }
           ],
@@ -5653,9 +5963,9 @@
         "technical_score": 100,
         "cot_weight": 55,
         "technical_weight": 45,
-        "headline": "Bias bullish: expect dips bought while price holds above 107.33.",
+        "headline": "Bias bullish: expect dips bought while price holds above 107.36.",
         "bullets": [
-          "Long bias above VWAP 107.33.",
+          "Long bias above VWAP 107.36.",
           "Momentum confirmation on breaks through OR high 107.23.",
           "If structure rotates below VWAP, reduce long aggression."
         ]
@@ -5726,34 +6036,34 @@
       "market_key": "dow_jones",
       "cot_score": 53,
       "cot_label": "NEUTRAL",
-      "pulse_score": 0,
-      "pulse_label": "BEARISH",
-      "confluence_score": 29,
-      "confluence_label": "BEARISH",
+      "pulse_score": 54,
+      "pulse_label": "NEUTRAL",
+      "confluence_score": 53,
+      "confluence_label": "NEUTRAL",
       "intraday": {
         "symbol": "DIA",
         "label": "Dow Jones",
-        "as_of_utc": "2026-12-31T19:41:53Z",
-        "last_price": 493.26,
-        "day_change_pct": -1.11,
-        "pulse_score": 0,
-        "pulse_label": "BEARISH",
+        "as_of_utc": "2026-12-31T21:00:00Z",
+        "last_price": 494.26,
+        "day_change_pct": -0.91,
+        "pulse_score": 54,
+        "pulse_label": "NEUTRAL",
         "metrics": {
-          "vwap": 494.3203,
-          "price_vs_vwap_pct": -0.21,
+          "vwap": 494.2381,
+          "price_vs_vwap_pct": 0.0,
           "opening_range_high": 497.64,
           "opening_range_low": 495.285,
           "opening_range_state": "Below OR Low",
-          "ema20": 493.076,
-          "ema50": 493.4401,
-          "ema_stack": "Mixed Stack",
+          "ema20": 493.862,
+          "ema50": 493.7182,
+          "ema_stack": "Bull Stack",
           "pivot": 500.2967,
-          "price_vs_pivot_pct": -1.41,
+          "price_vs_pivot_pct": -1.21,
           "prior_day_high": 504.18,
           "prior_day_low": 497.86,
-          "price_vs_prior_high_pct": -2.17,
-          "price_vs_prior_low_pct": -0.92,
-          "session_structure": "AM Range Breakout Down"
+          "price_vs_prior_high_pct": -1.97,
+          "price_vs_prior_low_pct": -0.72,
+          "session_structure": "Rotation Around VWAP"
         },
         "spark": {
           "today": [
@@ -6055,26 +6365,101 @@
             {
               "t": "2026-12-31T19:25:00Z",
               "p": 493.39,
-              "v": 13079
+              "v": 16339
             },
             {
               "t": "2026-12-31T19:30:00Z",
               "p": 493.23,
-              "v": 22051
+              "v": 22674
             },
             {
               "t": "2026-12-31T19:35:00Z",
               "p": 493.1599,
-              "v": 6778
+              "v": 6752
             },
             {
               "t": "2026-12-31T19:40:00Z",
-              "p": 493.085,
-              "v": 1696
+              "p": 493.25,
+              "v": 5713
             },
             {
-              "t": "2026-12-31T19:41:53Z",
-              "p": 493.26,
+              "t": "2026-12-31T19:45:00Z",
+              "p": 493.29,
+              "v": 6305
+            },
+            {
+              "t": "2026-12-31T19:50:00Z",
+              "p": 493.6401,
+              "v": 4215
+            },
+            {
+              "t": "2026-12-31T19:55:00Z",
+              "p": 493.5699,
+              "v": 11495
+            },
+            {
+              "t": "2026-12-31T20:00:00Z",
+              "p": 493.76,
+              "v": 11136
+            },
+            {
+              "t": "2026-12-31T20:05:00Z",
+              "p": 493.825,
+              "v": 17260
+            },
+            {
+              "t": "2026-12-31T20:10:00Z",
+              "p": 493.84,
+              "v": 7486
+            },
+            {
+              "t": "2026-12-31T20:15:00Z",
+              "p": 494.17,
+              "v": 9641
+            },
+            {
+              "t": "2026-12-31T20:20:00Z",
+              "p": 494.15,
+              "v": 20356
+            },
+            {
+              "t": "2026-12-31T20:25:00Z",
+              "p": 494.37,
+              "v": 17684
+            },
+            {
+              "t": "2026-12-31T20:30:00Z",
+              "p": 494.2,
+              "v": 20895
+            },
+            {
+              "t": "2026-12-31T20:35:00Z",
+              "p": 494.34,
+              "v": 30990
+            },
+            {
+              "t": "2026-12-31T20:40:00Z",
+              "p": 494.1,
+              "v": 126202
+            },
+            {
+              "t": "2026-12-31T20:45:00Z",
+              "p": 493.68,
+              "v": 67328
+            },
+            {
+              "t": "2026-12-31T20:50:00Z",
+              "p": 494.13,
+              "v": 77435
+            },
+            {
+              "t": "2026-12-31T20:55:00Z",
+              "p": 494.26,
+              "v": 362151
+            },
+            {
+              "t": "2026-12-31T21:00:00Z",
+              "p": 494.26,
               "v": 0
             }
           ],
@@ -6479,34 +6864,34 @@
       "market_key": "nasdaq_100",
       "cot_score": 62,
       "cot_label": "BULLISH",
-      "pulse_score": 36,
-      "pulse_label": "BEARISH",
-      "confluence_score": 50,
+      "pulse_score": 54,
+      "pulse_label": "NEUTRAL",
+      "confluence_score": 58,
       "confluence_label": "NEUTRAL",
       "intraday": {
         "symbol": "QQQ",
         "label": "Nasdaq-100",
-        "as_of_utc": "2026-12-31T19:42:05Z",
-        "last_price": 659.99,
-        "day_change_pct": -1.44,
-        "pulse_score": 36,
-        "pulse_label": "BEARISH",
+        "as_of_utc": "2026-12-31T21:00:00Z",
+        "last_price": 662.52,
+        "day_change_pct": -1.06,
+        "pulse_score": 54,
+        "pulse_label": "NEUTRAL",
         "metrics": {
-          "vwap": 659.6799,
-          "price_vs_vwap_pct": 0.05,
+          "vwap": 659.8179,
+          "price_vs_vwap_pct": 0.41,
           "opening_range_high": 669.5299,
           "opening_range_low": 664.1,
           "opening_range_state": "Below OR Low",
-          "ema20": 659.6045,
-          "ema50": 660.2808,
-          "ema_stack": "Mixed Stack",
+          "ema20": 661.593,
+          "ema50": 661.104,
+          "ema_stack": "Bull Stack",
           "pivot": 670.9633,
-          "price_vs_pivot_pct": -1.64,
+          "price_vs_pivot_pct": -1.26,
           "prior_day_high": 677.92,
           "prior_day_low": 665.42,
-          "price_vs_prior_high_pct": -2.64,
-          "price_vs_prior_low_pct": -0.82,
-          "session_structure": "Rotation Around VWAP"
+          "price_vs_prior_high_pct": -2.27,
+          "price_vs_prior_low_pct": -0.44,
+          "session_structure": "Trend Continuation"
         },
         "spark": {
           "today": [
@@ -6822,12 +7207,87 @@
             },
             {
               "t": "2026-12-31T19:40:00Z",
-              "p": 659.975,
-              "v": 127530
+              "p": 659.94,
+              "v": 190721
             },
             {
-              "t": "2026-12-31T19:42:05Z",
-              "p": 659.99,
+              "t": "2026-12-31T19:45:00Z",
+              "p": 660.0799,
+              "v": 231663
+            },
+            {
+              "t": "2026-12-31T19:50:00Z",
+              "p": 661.0503,
+              "v": 234140
+            },
+            {
+              "t": "2026-12-31T19:55:00Z",
+              "p": 661.1158,
+              "v": 330154
+            },
+            {
+              "t": "2026-12-31T20:00:00Z",
+              "p": 661.4283,
+              "v": 195646
+            },
+            {
+              "t": "2026-12-31T20:05:00Z",
+              "p": 661.685,
+              "v": 161021
+            },
+            {
+              "t": "2026-12-31T20:10:00Z",
+              "p": 662.06,
+              "v": 306693
+            },
+            {
+              "t": "2026-12-31T20:15:00Z",
+              "p": 662.595,
+              "v": 483416
+            },
+            {
+              "t": "2026-12-31T20:20:00Z",
+              "p": 662.47,
+              "v": 237604
+            },
+            {
+              "t": "2026-12-31T20:25:00Z",
+              "p": 662.9309,
+              "v": 202182
+            },
+            {
+              "t": "2026-12-31T20:30:00Z",
+              "p": 662.5,
+              "v": 297726
+            },
+            {
+              "t": "2026-12-31T20:35:00Z",
+              "p": 662.47,
+              "v": 274800
+            },
+            {
+              "t": "2026-12-31T20:40:00Z",
+              "p": 662.0,
+              "v": 288799
+            },
+            {
+              "t": "2026-12-31T20:45:00Z",
+              "p": 661.4335,
+              "v": 377599
+            },
+            {
+              "t": "2026-12-31T20:50:00Z",
+              "p": 662.06,
+              "v": 821361
+            },
+            {
+              "t": "2026-12-31T20:55:00Z",
+              "p": 662.47,
+              "v": 2056025
+            },
+            {
+              "t": "2026-12-31T21:00:00Z",
+              "p": 662.52,
               "v": 0
             }
           ],
@@ -7232,34 +7692,34 @@
       "market_key": "sp_500",
       "cot_score": 50,
       "cot_label": "NEUTRAL",
-      "pulse_score": 0,
-      "pulse_label": "BEARISH",
-      "confluence_score": 28,
-      "confluence_label": "BEARISH",
+      "pulse_score": 54,
+      "pulse_label": "NEUTRAL",
+      "confluence_score": 52,
+      "confluence_label": "NEUTRAL",
       "intraday": {
         "symbol": "SPY",
         "label": "S&P 500",
-        "as_of_utc": "2026-12-31T19:42:06Z",
-        "last_price": 721.05,
-        "day_change_pct": -1.17,
-        "pulse_score": 0,
-        "pulse_label": "BEARISH",
+        "as_of_utc": "2026-12-31T21:00:00Z",
+        "last_price": 723.41,
+        "day_change_pct": -0.85,
+        "pulse_score": 54,
+        "pulse_label": "NEUTRAL",
         "metrics": {
-          "vwap": 721.1892,
-          "price_vs_vwap_pct": -0.02,
+          "vwap": 721.3976,
+          "price_vs_vwap_pct": 0.28,
           "opening_range_high": 729.15,
           "opening_range_low": 724.81,
           "opening_range_state": "Below OR Low",
-          "ema20": 720.9054,
-          "ema50": 721.5744,
-          "ema_stack": "Mixed Stack",
+          "ema20": 722.4294,
+          "ema50": 722.1274,
+          "ema_stack": "Bull Stack",
           "pivot": 731.1724,
-          "price_vs_pivot_pct": -1.38,
+          "price_vs_pivot_pct": -1.06,
           "prior_day_high": 736.9763,
           "prior_day_low": 726.931,
-          "price_vs_prior_high_pct": -2.16,
-          "price_vs_prior_low_pct": -0.81,
-          "session_structure": "AM Range Breakout Down"
+          "price_vs_prior_high_pct": -1.84,
+          "price_vs_prior_low_pct": -0.48,
+          "session_structure": "Trend Continuation"
         },
         "spark": {
           "today": [
@@ -7561,26 +8021,101 @@
             {
               "t": "2026-12-31T19:25:00Z",
               "p": 721.29,
-              "v": 453526
+              "v": 492400
             },
             {
               "t": "2026-12-31T19:30:00Z",
-              "p": 721.02,
-              "v": 275801
+              "p": 721.04,
+              "v": 275552
             },
             {
               "t": "2026-12-31T19:35:00Z",
               "p": 720.85,
-              "v": 188909
+              "v": 188787
             },
             {
               "t": "2026-12-31T19:40:00Z",
-              "p": 721.13,
-              "v": 137912
+              "p": 721.08,
+              "v": 270290
             },
             {
-              "t": "2026-12-31T19:42:06Z",
-              "p": 721.05,
+              "t": "2026-12-31T19:45:00Z",
+              "p": 721.145,
+              "v": 276799
+            },
+            {
+              "t": "2026-12-31T19:50:00Z",
+              "p": 721.91,
+              "v": 291683
+            },
+            {
+              "t": "2026-12-31T19:55:00Z",
+              "p": 721.89,
+              "v": 335049
+            },
+            {
+              "t": "2026-12-31T20:00:00Z",
+              "p": 722.23,
+              "v": 307196
+            },
+            {
+              "t": "2026-12-31T20:05:00Z",
+              "p": 722.39,
+              "v": 412961
+            },
+            {
+              "t": "2026-12-31T20:10:00Z",
+              "p": 722.53,
+              "v": 298698
+            },
+            {
+              "t": "2026-12-31T20:15:00Z",
+              "p": 723.09,
+              "v": 699400
+            },
+            {
+              "t": "2026-12-31T20:20:00Z",
+              "p": 723.04,
+              "v": 508004
+            },
+            {
+              "t": "2026-12-31T20:25:00Z",
+              "p": 723.4589,
+              "v": 338896
+            },
+            {
+              "t": "2026-12-31T20:30:00Z",
+              "p": 723.19,
+              "v": 619217
+            },
+            {
+              "t": "2026-12-31T20:35:00Z",
+              "p": 723.19,
+              "v": 810026
+            },
+            {
+              "t": "2026-12-31T20:40:00Z",
+              "p": 722.71,
+              "v": 883580
+            },
+            {
+              "t": "2026-12-31T20:45:00Z",
+              "p": 722.12,
+              "v": 1069166
+            },
+            {
+              "t": "2026-12-31T20:50:00Z",
+              "p": 722.91,
+              "v": 1566352
+            },
+            {
+              "t": "2026-12-31T20:55:00Z",
+              "p": 723.09,
+              "v": 6566156
+            },
+            {
+              "t": "2026-12-31T21:00:00Z",
+              "p": 723.41,
               "v": 0
             }
           ],
@@ -7992,26 +8527,26 @@
       "intraday": {
         "symbol": "DX-Y.NYB",
         "label": "U.S. Dollar Index",
-        "as_of_utc": "2026-12-31T19:32:04Z",
-        "last_price": 107.438,
-        "day_change_pct": 0.41,
+        "as_of_utc": "2026-12-31T21:00:00Z",
+        "last_price": 107.492,
+        "day_change_pct": 0.05,
         "pulse_score": 100,
         "pulse_label": "BULLISH",
         "metrics": {
-          "vwap": 107.3269,
-          "price_vs_vwap_pct": 0.1,
+          "vwap": 107.3567,
+          "price_vs_vwap_pct": 0.13,
           "opening_range_high": 107.227,
           "opening_range_low": 107.149,
           "opening_range_state": "Above OR High",
-          "ema20": 107.4236,
-          "ema50": 107.3682,
+          "ema20": 107.4622,
+          "ema50": 107.4172,
           "ema_stack": "Bull Stack",
           "pivot": 106.9143,
-          "price_vs_pivot_pct": 0.49,
+          "price_vs_pivot_pct": 0.54,
           "prior_day_high": 107.005,
           "prior_day_low": 106.756,
-          "price_vs_prior_high_pct": 0.4,
-          "price_vs_prior_low_pct": 0.64,
+          "price_vs_prior_high_pct": 0.46,
+          "price_vs_prior_low_pct": 0.69,
           "session_structure": "AM Range Breakout Up"
         },
         "spark": {
@@ -8318,12 +8853,97 @@
             },
             {
               "t": "2026-12-31T19:30:00Z",
-              "p": 107.438,
+              "p": 107.434,
               "v": 0
             },
             {
-              "t": "2026-12-31T19:32:04Z",
-              "p": 107.438,
+              "t": "2026-12-31T19:35:00Z",
+              "p": 107.443,
+              "v": 0
+            },
+            {
+              "t": "2026-12-31T19:40:00Z",
+              "p": 107.459,
+              "v": 0
+            },
+            {
+              "t": "2026-12-31T19:45:00Z",
+              "p": 107.448,
+              "v": 0
+            },
+            {
+              "t": "2026-12-31T19:50:00Z",
+              "p": 107.442,
+              "v": 0
+            },
+            {
+              "t": "2026-12-31T19:55:00Z",
+              "p": 107.44,
+              "v": 0
+            },
+            {
+              "t": "2026-12-31T20:00:00Z",
+              "p": 107.453,
+              "v": 0
+            },
+            {
+              "t": "2026-12-31T20:05:00Z",
+              "p": 107.467,
+              "v": 0
+            },
+            {
+              "t": "2026-12-31T20:10:00Z",
+              "p": 107.47,
+              "v": 0
+            },
+            {
+              "t": "2026-12-31T20:15:00Z",
+              "p": 107.471,
+              "v": 0
+            },
+            {
+              "t": "2026-12-31T20:20:00Z",
+              "p": 107.464,
+              "v": 0
+            },
+            {
+              "t": "2026-12-31T20:25:00Z",
+              "p": 107.47,
+              "v": 0
+            },
+            {
+              "t": "2026-12-31T20:30:00Z",
+              "p": 107.465,
+              "v": 0
+            },
+            {
+              "t": "2026-12-31T20:35:00Z",
+              "p": 107.473,
+              "v": 0
+            },
+            {
+              "t": "2026-12-31T20:40:00Z",
+              "p": 107.466,
+              "v": 0
+            },
+            {
+              "t": "2026-12-31T20:45:00Z",
+              "p": 107.464,
+              "v": 0
+            },
+            {
+              "t": "2026-12-31T20:50:00Z",
+              "p": 107.466,
+              "v": 0
+            },
+            {
+              "t": "2026-12-31T20:55:00Z",
+              "p": 107.5,
+              "v": 0
+            },
+            {
+              "t": "2026-12-31T21:00:00Z",
+              "p": 107.492,
               "v": 0
             }
           ],
@@ -8814,7 +9434,7 @@
   },
   "forex_factory": {
     "source": "https://nfs.faireconomy.media/ff_calendar_thisweek.xml",
-    "fetched_at_utc": "2026-12-31T19:42:07Z",
+    "fetched_at_utc": "2027-01-01T01:18:21Z",
     "red_folder_count": 1,
     "high_impact_total_count": 1,
     "relevance_filter": "Major USD macro/Fed events for US index trading",
